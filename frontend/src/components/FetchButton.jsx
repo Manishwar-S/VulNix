@@ -23,6 +23,7 @@ const FetchButton = () => {
         if (res.status === 200) {
           setData(res.data.data);
           setMessage("Scraping complete.");
+          console.log(res.data);
         } else {
           setTimeout(fetchResults, 2000); // Poll every 2s until data is available
         }
